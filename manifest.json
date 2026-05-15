@@ -1,0 +1,8 @@
+{
+  "name": "assets-2d-space",
+  "description": "2D space-themed game assets (ships, planets, stations, asteroids, backgrounds)",
+  "version": "0.1.0",
+  "category": "2d",
+  "theme": "space",
+  "assets": []
+}
